@@ -1,6 +1,6 @@
 # Cliente — Prácticas de JavaScript
 
-Colección de prácticas y actividades de desarrollo en entorno cliente con JavaScript, HTML y CSS, realizadas por Ian Fuentes Bastida durante su formación en Desarrollo de Aplicaciones Web.
+Colección de prácticas y actividades de desarrollo en entorno cliente con JavaScript, HTML y CSS. Proyecto de Desarrollo de Aplicaciones Web.
 
 ## Tecnologías
 
@@ -17,6 +17,4 @@ Colección de prácticas y actividades de desarrollo en entorno cliente con Java
 - `practica/`: prácticas adicionales.
 - `server.mjs`: servidor en JavaScript para las prácticas.
 
-## Autor
 
-Ian Fuentes Bastida — [GitHub](https://github.com/ianfb37)
